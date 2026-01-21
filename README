@@ -1,0 +1,44 @@
+HTML Image Base64 Processor
+
+HTML Image Base64 Processor es un script en Python que convierte las imágenes contenidas en archivos HTML a formato Base64 y genera una nueva versión del HTML sin modificar el archivo original.
+
+El script permite procesar archivos HTML individuales o directorios completos (incluyendo subdirectorios).
+
+Installation
+
+Este proyecto no requiere dependencias externas.
+
+Asegúrate de tener Python 3.x instalado:
+
+python --version
+
+Usage
+
+Edita el archivo main.py y define las rutas a procesar:
+
+paths = [
+    "test/"
+]
+
+
+Ejecuta el script desde la terminal:
+
+python main.py
+
+
+Por cada archivo HTML procesado se generará un nuevo archivo:
+
+*_base64.html
+
+
+El script imprimirá en consola el resumen del proceso:
+
+{
+  "success": {},
+  "fail": {}
+}
+
+Contributing
+
+Las pull requests son bienvenidas.
+Para cambios mayores, por favor abre un issue primero para discutir lo que deseas modificar.
